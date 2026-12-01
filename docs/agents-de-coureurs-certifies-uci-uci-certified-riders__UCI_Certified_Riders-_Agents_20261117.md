@@ -1,15 +1,15 @@
 ---
-source_pdf: 20261028_UCI_Certified_Riders-_Agents.pdf
-source_url: https://assets.ctfassets.net/761l7gh5x5an/3h0FLd2SnseyczC3IXZpwW/81c36a7f52f38647ce5009d1fac08dac/20261028_UCI_Certified_Riders-_Agents.pdf
-source_sha256: 90c40a865c08c3cd12f71105a35766904bcd669edce7043d1e64a5b136a04b08
+source_pdf: UCI_Certified_Riders-_Agents_20261117.pdf
+source_url: https://assets.ctfassets.net/761l7gh5x5an/2dsyXOlc8EHcdJaRgAiLIJ/5bbeb51a4e756acd30d920f1d886fc28/UCI_Certified_Riders-_Agents_20261117.pdf
+source_sha256: ef05299f58c6dc8c3a122f1794e32dc3c2ed519398cbc9ab83f3c6cba91b615b
 converter: pymupdf4llm
 ---
 
 **Agents de Coureurs certifiés UCI UCI certified Riders' Agents** 
 
-27.10.2026 
+17.11.2026 
 
-![](images/20261028_UCI_Certified_Riders-_Agents.pdf-0001-02.png)
+![](images/UCI_Certified_Riders-_Agents_20261117.pdf-0001-02.png)
 
 _Les personnes figurant sur la liste ci-dessous ont passé avec succès l'examen UCI d'agent de coureurs, tel qu’exigé par le règlement UCI d'agent de coureurs. Toute personne autorisée à exercer la fonction d’agent de coureurs sans se soumettre à l’examen UCI d’agent de coureurs, en vertu du règlement UCI d’agent de coureurs (voir article 4), ne figure pas sur la liste ci-dessous._ 
 
@@ -27,9 +27,9 @@ _Ordered by residence country_
 
 **Agents de Coureurs certifiés UCI UCI certified Riders' Agents** 
 
-27.10.2026 
+17.11.2026 
 
-![](images/20261028_UCI_Certified_Riders-_Agents.pdf-0002-02.png)
+![](images/UCI_Certified_Riders-_Agents_20261117.pdf-0002-02.png)
 
 _Les personnes figurant sur la liste ci-dessous ont passé avec succès l'examen UCI d'agent de coureurs, tel qu’exigé par le règlement UCI d'agent de coureurs. Toute personne autorisée à exercer la fonction d’agent de coureurs sans se soumettre à l’examen UCI d’agent de coureurs, en vertu du règlement UCI d’agent de coureurs (voir article 4), ne figure pas sur la liste ci-dessous._ 
 

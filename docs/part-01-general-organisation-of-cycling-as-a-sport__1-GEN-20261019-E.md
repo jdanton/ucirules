@@ -1,7 +1,7 @@
 ---
-source_pdf: 1-GEN-20261001-E.pdf
-source_url: https://assets.ctfassets.net/761l7gh5x5an/MiBPXV3F9Y4jGKqffTUNr/30776cf4f3b4081182c27fb0a95e3264/1-GEN-20261001-E.pdf
-source_sha256: 2fb29a380fa3188e2a6fea1b3edf14d6a80548dc0286bc20287a6a1b392b8b71
+source_pdf: 1-GEN-20261019-E.pdf
+source_url: https://assets.ctfassets.net/761l7gh5x5an/MiBPXV3F9Y4jGKqffTUNr/5d3842a851946a9d416273b67bd50ae5/1-GEN-20261019-E.pdf
+source_sha256: 8da2e0acd1ff5785f0835afaa6f99a833b51c8db80281b405a98245dba521126
 converter: pymupdf4llm
 ---
 
@@ -11,11 +11,11 @@ converter: pymupdf4llm
 
 # **PART 1 GENERAL ORGANISATION OF CYCLING AS A SPORT** 
 
-**Version on 01.10.2026** 
+**Version on 19.10.2026** 
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 1 
 
@@ -23,7 +23,7 @@ E0726
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 2 
 
@@ -65,7 +65,7 @@ The granting of the licence shall not imply that the issuing authority recognise
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 3 
 
@@ -101,7 +101,7 @@ Notwithstanding the above, the applicant may be granted a licence if the anti-do
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 4 
 
@@ -145,11 +145,11 @@ _(article introduced on 23.10.19)_
 
    - 1.3 A pacer 
 
-      - A motor-cycle-mounted pacer (motorcycle, moped, derny) 
+A motor-cycle-mounted pacer (motorcycle, moped, derny) 
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 5 
 
@@ -203,7 +203,7 @@ _(text modified on 01.01.00; 15.10.04; 25.06.07; 01.07.11; 01.01.13; 11.02.20)_
 
 ##### **Issuing procedure** 
 
-- **1.1.011** The licence shall be issued by the federation of the country where, according to the legislation of that country, the applicant has their main residence at the time of application. The licence holder shall remain affiliated to that federation until the expiry of the licence, even if they chang <del>es</del> country of residence. 
+- **1.1.011** The licence shall be issued by the federation of the country where, according to the legislation of that country, the applicant has their main residence at the time of application. The licence holder shall remain affiliated to that federation until the expiry of the licence, even if they change <del>s</del> country of residence. 
 
 _(text modified on 01.02.26)_ 
 
@@ -221,7 +221,7 @@ _(text modified on 01.02.26)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 6 
 
@@ -275,7 +275,7 @@ _(text modified on 01.01.00; 01.02.26)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 7 
 
@@ -347,7 +347,7 @@ Phone number of the contact person<sup>1</sup>:
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 8 
 
@@ -391,7 +391,7 @@ I also agree that my personal information may be used and/or transmitted, when n
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 9 
 
@@ -411,7 +411,7 @@ _(text modified on 01.01.00; 13.08.04; 15.10.04; 01.01.17; 01.01.18; 25.06.18; 1
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 10 
 
@@ -419,11 +419,11 @@ E0726
 
 On the front 
 
-![](images/1-GEN-20261001-E.pdf-0011-02.png)
+![](images/1-GEN-20261019-E.pdf-0011-02.png)
 
 On the back 
 
-![](images/1-GEN-20261001-E.pdf-0011-04.png)
+![](images/1-GEN-20261019-E.pdf-0011-04.png)
 
 All National Federations must produce licenses which are materially the same as the format presented above. The license year must be in the position and of the font size shown. If a Federation wishes to issue licenses with a QR code or a bar code, space is provided on the reverse of the license for this purpose. 
 
@@ -435,7 +435,7 @@ _(text modified on 06.10.97; 01.01.04; 13.08.04; 15.10.04; 01.01.17; 01.01.18; 0
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 11 
 
@@ -489,7 +489,7 @@ _(text modified on 01.01.05)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 12 
 
@@ -521,7 +521,7 @@ _(text modified on 08.06.00; 01.01.04; 01.10.11; 01.05.14; 01.01.19; 05.02.19; 0
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 13 
 
@@ -559,7 +559,7 @@ In international Trials and BMX Racing, BMX Freestyle, Indoor Cycling and Para C
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 14 
 
@@ -617,7 +617,7 @@ The category is not used in disciplines where riders are considered Elite from s
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 15 
 
@@ -671,7 +671,7 @@ UCI continental teams and UCI women’s continental teams: articles 2.17.001 and
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 16 
 
@@ -719,13 +719,13 @@ _(text modified on 01.01.05)_
 
 _(numbering of articles modified on 01.01.05)_ 
 
-   - [articles 1.1.112 and 1.1.122 abrogated on 01.01.04, previous article 1.1.125 on 01.01.05] 
+[articles 1.1.112 and 1.1.122 abrogated on 01.01.04, previous article 1.1.125 on 01.01.05] 
 
 - **1.1.047** The commissaire is an official appointed by the UCI or a national federation to ensure that cycling events comply with the provisions of the regulations that may apply. 
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 17 
 
@@ -733,7 +733,7 @@ E0726
 
 Such appointment shall be based on the criteria established by the UCI or the national federation, if any, and may be withdrawn at its discretion. 
 
-   - ( _text modified on 25.06.19)_ 
+( _text modified on 25.06.19)_ 
 
 - **1.1.048** Commissaires, both individually and/or in a panel shall direct the sporting aspects of cycling events and ensure that the event be in all respects conducted according to the regulations. They shall, in particular, ensure that the regulations specific to a race, the manner in which it is conducted and all technical provisions relating thereto comply strictly with the applicable provisions of the regulations. 
 
@@ -775,7 +775,7 @@ _(article introduced on 01.01.17; text modified on 01.01.19; 05.02.19; 01.02.26)
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 18 
 
@@ -831,7 +831,7 @@ The syllabus for each training course shall comprise a general part common to al
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 19 
 
@@ -899,7 +899,7 @@ _(text modified on 01.01.04; 01.01.07; 01.01.17; 01.02.26)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 20 
 
@@ -949,7 +949,7 @@ _(text modified on 06.10.97; 01.01.03; 01.01.10; 01.01.17; 23.10.19)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 21 
 
@@ -995,7 +995,7 @@ _(text modified on 15.10.04)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 22 
 
@@ -1003,13 +1003,27 @@ E0726
 
 - **1.1.077** Sports directors shall hold the appropriate licence. 
 
-Sports directors and assistant sports directors of UCI WorldTeams, UCI Women’s WorldTeams, UCI Women’s ProTeams and UCI ProTeams must also have successfully passed the UCI examination. 
+**Special provisions for UCI WorldTeams, UCI Women’s WorldTeams, UCI ProTeams and UCI Women’s ProTeams.** 
+
+Sports directors and assistant sports directors of UCI WorldTeams, UCI Women’s WorldTeams, UCI Women’s ProTeams and UCI ProTeams must also have successfully passed the UCI Professional Sports Director Course examination. 
 
 Sports directors and assistant sports directors of UCI WorldTeams, UCI Women’s WorldTeams, UCI Women’s ProTeams and UCI ProTeams who intend to be registered as such for the first time must pass the examination the year before taking on the role. 
 
 The registration of Sports Directors and assistant sports directors of UCI WorldTeams, UCI Women’s WorldTeams, UCI Women’s ProTeams and UCI ProTeams shall only be confirmed by the UCI if the examination is successfully passed. 
 
-_(text modified on 15.10.04; 01.01.13; 01.01.15; 01.01.17; 01.07.18; 01.01.20; 01.10.22; 01.07.24; 01.02.26)_ 
+##### **Special Provisions for UCI Continental Team and UCI Women’s Continental Team** 
+
+Sports directors and assistant sports directors of UCI Continental Teams and UCI Women’s Continental Teams must have successfully passed the UCI Sports Director course. 
+
+The registration of Sports Directors and assistant sports directors of UCI Continental Teams and UCI Women’s Continental Teams shall only be confirmed by the UCI if the UCI Sports Director course is successfully passed. 
+
+##### **Special Provisions for National Teams** 
+
+Sports directors and assistant sports directors of National Teams appointed to the UCI Road World Championships or participating in events of the UCI International Calendar must have successfully passed the UCI Sports Director course. 
+
+The accreditation of Sports Directors and assistant sports directors of National Teams shall only be confirmed by the UCI or the organiser if the UCI Sports Director course is successfully passed. 
+
+_(text modified on 15.10.04; 01.01.13; 01.01.15; 01.01.17; 01.07.18; 01.01.20; 01.10.22; 01.07.24; 01.02.26; 19.10.26)_ 
 
 - **1.1.078** Besides the tasks and responsibilities which are provided for in the regulations, the team manager shall be responsible for the organisation of the sporting activities and for the social and human conditions in which the riders practise the sport of cycling within the team. 
 
@@ -1020,6 +1034,14 @@ _(text modified on 01.01.05)_
 _(text modified on 01.01.05)_ 
 
 - **1.1.080** The team manager shall ensure that the regulations are complied with by all those who belong to the team or who work for it in whatever capacity. 
+
+GENERAL ORGANISATION OF CYCLING AS A SPORT 
+
+E1026 
+
+23 
+
+**<u>UCI CYCLING REGULATIONS</u>** 
 
 He shall set an example to the others. 
 
@@ -1032,14 +1054,6 @@ _(text modified on 01.01.04; 01.01.05)_
 - **1.1.082** The team manager shall ensure that tasks are appropriately divided between all the persons mentioned in article 1.1.080, with the exception of the riders. The tasks for each person shall be clearly specified and respect the regulations. Those persons with titles shall be listed by name. The division of tasks shall be in written form. A copy shall be given to all persons mentioned in 1.1.080. A copy shall also be submitted to the national federation. Teams registered with the UCI and national teams shall also submit a copy to the UCI. 
 
 _(text modified on 01.01.05)_ 
-
-GENERAL ORGANISATION OF CYCLING AS A SPORT 
-
-E0726 
-
-23 
-
-**<u>UCI CYCLING REGULATIONS</u>** 
 
 - **1.1.083** The team manager shall regularly consult all persons mentioned in article 1.1.080 regarding human and social conditions, equipment, risks involved in cycling and the competition schedule for each rider. He shall make a report on each consultation. Upon their request, a copy of the reports shall be submitted to the national federation or the UCI. 
 
@@ -1057,6 +1071,14 @@ _(text modified on 01.01.05)_
 
 _(text modified on 01.01.05; 01.02.26)_ 
 
+GENERAL ORGANISATION OF CYCLING AS A SPORT 
+
+E1026 
+
+24 
+
+**<u>UCI CYCLING REGULATIONS</u>** 
+
 #### **§ 6 Technical delegate** 
 
 - **1.1.087** The UCI may appoint a technical delegate to any cycling event. The role of the technical delegate is defined in the respective Parts of the regulations for each discipline. 
@@ -1065,7 +1087,7 @@ _(text modified on 01.01.05; 01.02.26)_
 
 - **§ 7 Miscellaneous** 
 
-_(§ introduced on 01.01.19)_ 
+   - _(§ introduced on 01.01.19)_ 
 
 ##### **Betting** 
 
@@ -1076,14 +1098,6 @@ _(§ introduced on 01.01.19)_
 - take part in or assist in the determination of the betting odds offered on a cycling event. 
 
 In addition, it is forbidden for licence-holders to place bets or agree with a third person for a bet to be placed in relation to the following events: 
-
-GENERAL ORGANISATION OF CYCLING AS A SPORT 
-
-E0726 
-
-24 
-
-**<u>UCI CYCLING REGULATIONS</u>** 
 
 - a) Events in which their team may participate or in relation to which they are directly involved in another manner; 
 
@@ -1099,11 +1113,21 @@ _(text modified on 11.02.20; 01.02.26)_
 
 - **1.1.089** Without prejudice of the applicable law, no brand of tobacco, spirits, pornographic products or any other products that might damage the image of the UCI or the sport of cycling in general shall be associated directly or indirectly with a licence-holder, a UCI team or a national or international cycling competition. 
 
-As defined in the present article, a spirit is a beverage with a content in alcohol of 15% or more. 
+   - As defined in the present article, a spirit is a beverage with a content in alcohol of 15% or more. 
 
 - **1.1.090** 1. Sponsorship by betting companies (including national lotteries) is forbidden if the betting company holds any shares or any contractual arrangements which grant it a right to take part directly or indirectly in the management or decision-making of the organiser, team or licence-holder concerned, unless the betting operator abstains from organising bets in relation to events of the organiser concerned or in relation to the events in which the team or the licence-holder concerned takes part and, with regard to any other cycling event, complies with the list of authorised bets drawn up by the UCI Management Committee.. 
 
-2. In all other cases, sponsorship by betting companies is authorised provided the sponsor complies with the list of authorised bets drawn up by the UCI Management Committee, published as Annexe A of the present Part of the UCI Regulations. It is consequently forbidden to be sponsored by a betting company which organises bets on events which do not appear on the said list and/or types of bets which do not appear on the list. 
+2. In all other cases, sponsorship by betting companies is authorised provided the sponsor complies with the list of authorised bets drawn up by the UCI Management Committee, published as Annexe A of the present Part of the UCI Regulations. It is 
+
+GENERAL ORGANISATION OF CYCLING AS A SPORT 
+
+E1026 
+
+25 
+
+**<u>UCI CYCLING REGULATIONS</u>** 
+
+consequently forbidden to be sponsored by a betting company which organises bets on events which do not appear on the said list and/or types of bets which do not appear on the list. 
 
 3. In addition, any organiser, team or licence-holder wishing to be sponsored by a betting company shall: 
 
@@ -1114,14 +1138,6 @@ As defined in the present article, a spirit is a beverage with a content in alco
    - i. collecting insider information and/or any other information that could be used to manipulate a cycling event 
 
    - ii. participating in any decision of a sporting nature. 
-
-GENERAL ORGANISATION OF CYCLING AS A SPORT 
-
-E0726 
-
-25 
-
-**<u>UCI CYCLING REGULATIONS</u>** 
 
 4. The organiser, team or licence-holder wishing to be sponsored by a betting company shall provide documentation establishing compliance with the conditions above along with its request for registration before the UCI or the national federation, if applicable, and as determined by the applicable provisions. In the event the organiser, team or licence-holder is already registered at the time it wishes to obtain sponsorship by a betting operator, the documentation shall be submitted without delay for approval to the UCI or the national federation and in any case no later than two months prior to the event during which the organiser, team or licence-holder wishes to grant visibility to the betting operator. 
 
@@ -1139,7 +1155,7 @@ _(text modified on 11.02.20)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 26 
 
@@ -1211,7 +1227,7 @@ A national race is a race entered on a national calendar.
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 27 
 
@@ -1247,7 +1263,7 @@ If a race is run over the territory of several countries, the race shall be incl
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 28 
 
@@ -1293,7 +1309,7 @@ For road events, the documentation must be submitted to the UCI no later than th
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 29 
 
@@ -1357,7 +1373,7 @@ _(article introduced on 01.07.22)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 30 
 
@@ -1399,7 +1415,7 @@ _(text modified on 01.06.98; 01.02.03; 01.01.04; 01.01.05; 01.01.21; 01.07.22; 0
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 31 
 
@@ -1439,7 +1455,7 @@ _(text modified on 01.02.26)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 32 
 
@@ -1487,7 +1503,7 @@ _(texte modified on 01.07.22)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 33 
 
@@ -1529,7 +1545,7 @@ The following specific conditions shall apply for the approval of a series:
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 34 
 
@@ -1543,7 +1559,7 @@ Any application for a series shall also be assessed on the following criteria:
 
 - Fairness and openness of sporting competitions; 
 
-- Equal chances for all participants; 
+   - Equal chances for all participants; 
 
    - Ethical values in sport; 
 
@@ -1583,7 +1599,7 @@ _(text modified on 01.01.05; 01.01.19; 01.02.26)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 35 
 
@@ -1613,7 +1629,7 @@ _(text modified on 01.01.04; 01.01.05; 01.09.05; 01.01.06; 01.01.08; 01.07.10; 0
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 36 
 
@@ -1655,7 +1671,7 @@ _(text modified on 01.01.06; 01.03.22)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 37 
 
@@ -1693,7 +1709,7 @@ _(text modified on 01.01.05)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 38 
 
@@ -1759,7 +1775,7 @@ The organiser may, if necessary, make a substantial change to the timetable for 
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 39 
 
@@ -1805,7 +1821,7 @@ At least 50 days before the event, an invited party shall inform the organiser i
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 40 
 
@@ -1849,7 +1865,7 @@ Should the organiser refuse without valid reason to allow an entered team to sta
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 41 
 
@@ -1901,7 +1917,7 @@ _(article modified on 01.02.26)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 42 
 
@@ -1947,7 +1963,7 @@ _(text modified on 01.01.98; 01.01.05; 01.01.25)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 43 
 
@@ -1987,7 +2003,7 @@ For events which are not included in the centralised platform, the event organis
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 44 
 
@@ -2029,7 +2045,7 @@ For Men Elite UCI WorldTour, UCI ProSeries and class 1 events as well as Women E
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 45 
 
@@ -2077,7 +2093,7 @@ _(text modified on 01.02.26)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 46 
 
@@ -2085,7 +2101,7 @@ E0726
 
 - **1.2.082** Riders shall act with utmost caution. They shall be held responsible for any accidents that they cause. 
 
-They shall, in the way they behave in the race, observe the legislation of the country where the race takes place. 
+   - They shall, in the way they behave in the race, observe the legislation of the country where the race takes place. 
 
 - **1.2.083** Carrying and using glass containers shall be forbidden during competitions, on the field of play. 
 
@@ -2119,7 +2135,7 @@ _(text modified on 01.01.04; 01.01.05; 01.01.06; 01.01.08; 01.01.09; 01.10.13; 0
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 47 
 
@@ -2165,7 +2181,7 @@ _(text modified on 01.01.04; 01.01.05; 03.06.16)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 48 
 
@@ -2199,7 +2215,7 @@ _(text modified on 01.01.00; 01.01.04; 01.09.04; 01.01.05)_
 
 - **1.2.101** In road, mountain bike, BMX Racing and cyclo-cross events, a "FINISH" label or an arch must be fixed above the finishing line and perpendicular to the road or course. Should the label or arch have disappeared or been damaged, the finish line shall be indicated by a black and white chequered flag. 
 
-   - A banner shall also be used for any finish or for the passing of any intermediate point for a classification as well as at the top of mountain passes during road races. Should the banner have disappeared or been damaged, a black and white chequered flag shall be used. 
+A banner shall also be used for any finish or for the passing of any intermediate point for a classification as well as at the top of mountain passes during road races. Should the banner have disappeared or been damaged, a black and white chequered flag shall be used. 
 
 For road races two panels placed on each side of the road can be used instead of a banner to indicate the intermediate and mountain passes. The panels must be of sufficient height to guarantee their visibility by the riders and follow vehicles. 
 
@@ -2215,7 +2231,7 @@ _(text modified on 01.01.05; 01.07.11; 01.01.15; 01.02.26)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 49 
 
@@ -2269,7 +2285,7 @@ _(text modified on 01.01.05; 01.01.09)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 50 
 
@@ -2301,7 +2317,7 @@ _(text modified on 15.10.04; 01.01.13; 01.01.15; 01.01.17)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 51 
 
@@ -2331,7 +2347,7 @@ _(text modified on 01.02.26)_
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
-E0726 
+E1026 
 
 52 
 
@@ -2999,7 +3015,7 @@ _(text modified on 01.01.05; 25.06.07; 01.01.17; 01.07.26)_
 
 (see diagram «Measurements (1)») 
 
-![](images/1-GEN-20261001-E.pdf-0073-04.png)
+![](images/1-GEN-20261019-E.pdf-0073-04.png)
 
 - **1.3.012** A bicycle shall not measure more than 185 cm in length and 50 cm in width overall. 
 
@@ -3015,7 +3031,7 @@ E0726
 
 **<u>UCI CYCLING REGULATIONS</u>** 
 
-![](images/1-GEN-20261001-E.pdf-0074-01.png)
+![](images/1-GEN-20261019-E.pdf-0074-01.png)
 
 _(text modified on 01.10.10; 01.02.12; 01.10.12; 23.10.19; 01.01.23; 01.01.25)_ 
 
@@ -3053,7 +3069,7 @@ Wheels approved in mass start competitions in the disciplines of road and cyclo-
 
 - the maximum height of the rim does not measure more than 65 mm (measured as the perpendicular distance from the tangential line passing through any point of the outer extremity of the rim to the inner extremity of the rim), see illustration below; 
 
-![](images/1-GEN-20261001-E.pdf-0075-05.png)
+![](images/1-GEN-20261019-E.pdf-0075-05.png)
 
 - have at least 12 spokes, which can be round, flattened or oval, provided that no dimension of their sections exceeds 10 mm. 
 
@@ -3125,11 +3141,11 @@ E0726
 
 **Shape (1)** 
 
-![](images/1-GEN-20261001-E.pdf-0078-03.png)
+![](images/1-GEN-20261019-E.pdf-0078-03.png)
 
-![](images/1-GEN-20261001-E.pdf-0078-04.png)
+![](images/1-GEN-20261019-E.pdf-0078-04.png)
 
-![](images/1-GEN-20261001-E.pdf-0078-05.png)
+![](images/1-GEN-20261019-E.pdf-0078-05.png)
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
@@ -3141,13 +3157,13 @@ E0726
 
 **Position of the seat post box Shape (2)** 
 
-![](images/1-GEN-20261001-E.pdf-0079-02.png)
+![](images/1-GEN-20261019-E.pdf-0079-02.png)
 
-![](images/1-GEN-20261001-E.pdf-0079-03.png)
+![](images/1-GEN-20261019-E.pdf-0079-03.png)
 
-![](images/1-GEN-20261001-E.pdf-0079-04.png)
+![](images/1-GEN-20261019-E.pdf-0079-04.png)
 
-![](images/1-GEN-20261001-E.pdf-0079-05.png)
+![](images/1-GEN-20261019-E.pdf-0079-05.png)
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
@@ -3159,7 +3175,7 @@ E0726
 
 ##### **Position of compensation triangles Shape (3)** 
 
-![](images/1-GEN-20261001-E.pdf-0080-02.png)
+![](images/1-GEN-20261019-E.pdf-0080-02.png)
 
 - **1.3.021** [article abrogated on 01.01.21] 
 
@@ -3171,7 +3187,7 @@ In addition, all handlebars must conform to the following:
 
 - The maximum dimension of the cross section of the handlebars is 80 mm for track, and 65 / 80 mm for road and cyclo-cross  (see diagram «structure 1.0 Track» and «structure 1.0 Road, Cyclo-cross») 
 
-![](images/1-GEN-20261001-E.pdf-0080-08.png)
+![](images/1-GEN-20261019-E.pdf-0080-08.png)
 
 **Structure (1.0) Track** 
 
@@ -3183,7 +3199,7 @@ E0726
 
 **<u>UCI CYCLING REGULATIONS</u>** 
 
-![](images/1-GEN-20261001-E.pdf-0081-01.png)
+![](images/1-GEN-20261019-E.pdf-0081-01.png)
 
 **Structure (1.0) Road, Cyclo-cross** 
 
@@ -3205,13 +3221,13 @@ E0726
 
 **<u>UCI CYCLING REGULATIONS</u>** 
 
-![](images/1-GEN-20261001-E.pdf-0082-01.png)
+![](images/1-GEN-20261019-E.pdf-0082-01.png)
 
 **Structure (1)** 
 
 The brake controls attached to the handlebars shall consist of two supports with levers. It must be possible to operate the brakes by pulling on the levers with the hands on the lever supports <mark>in a safe manner. The maximum inclination of brake levers shall be 10° and the m</mark> inimum measurement between the inside of the extremities of the brake levers shall be 280 mm. Any extension to or reconfiguration of the supports to enable an alternative use is prohibited. A combined system of brake and gear controls is authorised. 
 
-![](images/1-GEN-20261001-E.pdf-0082-04.png)
+![](images/1-GEN-20261019-E.pdf-0082-04.png)
 
 _(text modified on 01.01.05; 01.02.12; 01.11.14; 01.01.23; 01.04.24; 01.01.26)_ 
 
@@ -3237,7 +3253,7 @@ Traditional handlebars or base bar steering systems must be positioned in the ar
 
 A fixed time trial extension handlebar must be positioned in compliance with one of the four categories presented below and the measurements shown in diagram “Structure (1B)”: 
 
-![](images/1-GEN-20261001-E.pdf-0083-08.png)
+![](images/1-GEN-20261019-E.pdf-0083-08.png)
 
 **Structure (1B)** 
 
@@ -3359,7 +3375,7 @@ _(text modified on 07.06.00; 01.01.05; 01.04.07; 01.01.09; 01.02.12; 01.10.12; 2
 
 - **1.3.024** Any device, added or blended into the structure, that is destined to decrease, or which has the effect of decreasing, resistance to air penetration or artificially to accelerate propulsion, such as a protective screen, fuselage form fairing or the like, shall be prohibited. 
 
-![](images/1-GEN-20261001-E.pdf-0085-20.png)
+![](images/1-GEN-20261019-E.pdf-0085-20.png)
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
@@ -3371,11 +3387,11 @@ E0726
 
 A protective screen shall be defined as a fixed component that serves as a windscreen or windbreak designed to protect another fixed element of the bicycle in order to reduce its wind resistance. 
 
-![](images/1-GEN-20261001-E.pdf-0086-02.png)
+![](images/1-GEN-20261019-E.pdf-0086-02.png)
 
 A fuselage form shall be defined as an extension or streamlining of a section. This shall be tolerated as long as the ratio between the length L and the diameter D does not exceed established dimensional requirements as defined in articles 1.3.020 (framesets), 1.3.022 and 1.3.023 (handlebars, base bars and fixed time trial extension). 
 
-![](images/1-GEN-20261001-E.pdf-0086-04.png)
+![](images/1-GEN-20261019-E.pdf-0086-04.png)
 
 GENERAL ORGANISATION OF CYCLING AS A SPORT 
 
@@ -3385,7 +3401,7 @@ E0726
 
 **<u>UCI CYCLING REGULATIONS</u>** 
 
-![](images/1-GEN-20261001-E.pdf-0087-01.png)
+![](images/1-GEN-20261019-E.pdf-0087-01.png)
 
 A fairing shall be defined as the use or adaptation of a component of the bicycle in such a fashion that it encloses a moving part of the bicycle such as the wheels or the chainset. Therefore, it should be possible to pass a rigid card (like a credit card) between the fixed structure and the moving part. 
 
@@ -3419,7 +3435,7 @@ _(text modified on 01.09.04; 01.01.05; 01.01.09, 01.07.09; 01.07.10; 27.03.17; 0
 
 #### **Section 3: riders' clothing** 
 
-#### **§ 1 General provisions** 
+   - **§ 1 General provisions** 
 
 - **1.3.026** When competing, all riders shall wear a jersey with sleeves and a pair of shorts, possibly in the form of a one-piece skinsuit. By shorts it is understood that these are shorts that come above the knee. 
 
@@ -3499,7 +3515,7 @@ E0726
 
 **<u>UCI CYCLING REGULATIONS</u>** 
 
-![](images/1-GEN-20261001-E.pdf-0090-01.png)
+![](images/1-GEN-20261019-E.pdf-0090-01.png)
 
 _(text modified on 05.05.03; 01.01.04; 01.08.04; 01.01.05; 01.02.07; 01.07.11; 01.01.15; 01.01.17; 27.03.17; 01.01.23; 01.01.26)_ 
 
@@ -3511,7 +3527,7 @@ _(text modified on 01.02.25)_
 
 - **1.3.033** Modifications to the surface roughness of clothing are authorised but may only be the result of threading, weaving or assembling of the fabric. Surface roughness modifications shall be limited to a profile difference of 1mm at most. 
 
-![](images/1-GEN-20261001-E.pdf-0090-07.png)
+![](images/1-GEN-20261019-E.pdf-0090-07.png)
 
 The measure of surface roughness modification shall be made without pressure or traction on the clothing. 
 
@@ -3529,7 +3545,7 @@ _(text modified on 01.01.02; 01.01.04; 01.04.07; 01.10.10; 01.02.12; 04.03.19; 0
 
 - **1.3.033** Socks and overshoes used in competition may not rise above the height defined **bis** by half the distance between the middle of the lateral malleolus and the middle of the fibula head. 
 
-![](images/1-GEN-20261001-E.pdf-0091-03.png)
+![](images/1-GEN-20261019-E.pdf-0091-03.png)
 
 _(article introduced on 15.10.18)_ 
 

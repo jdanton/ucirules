@@ -24,11 +24,6 @@
     "stem": "13-SEC-2023-02-15-ENG_-_version_to_be_published_10_february_2026",
     "sha256": "e8a711b7f815adec4ae8ffb0daa5a839539bde0f86a25fecad4ae6b531fde9d3"
   },
-  "https://assets.ctfassets.net/761l7gh5x5an/1FTq2wssjEzoMO93vJyF9D/816fb110b49af0b623ce069033531813/2026_UCI_Gran_Fondo_World_Championships_-_Qualification_System_ENG.pdf": {
-    "name": "qualification-system-for-the-2026-uci-gran-fondo__2026_UCI_Gran_Fondo_World_Championships_-_Qualification_System_ENG.md",
-    "stem": "2026_UCI_Gran_Fondo_World_Championships_-_Qualification_System_ENG",
-    "sha256": "dc0f6794fef7aa33ec126149ae6267955cbb97998015f626188337feac27c43d"
-  },
   "https://assets.ctfassets.net/761l7gh5x5an/1KTLUdyYs5GpBYK6N17Arr/078292f84497b75614e7673d21dc5710/UCI_MTB_Rules_-_Part_IV_-_Rule_Changes_on_01.01.2026_-_ENG.pdf": {
     "name": "part-04-mountain-bike__UCI_MTB_Rules_-_Part_IV_-_Rule_Changes_on_01.01.2026_-_ENG.md",
     "stem": "UCI_MTB_Rules_-_Part_IV_-_Rule_Changes_on_01.01.2026_-_ENG",
@@ -49,10 +44,20 @@
     "stem": "2024.09.09_UCI_Regulations_for_Results_Management",
     "sha256": "c0171adfd60339aba064c7813c14648547a0e5e8486e8dce32746abd3347671c"
   },
+  "https://assets.ctfassets.net/761l7gh5x5an/1dgoTlZjbBaNK0RAHV9JeB/a6515db80a5c8ce2b3251f574948fb93/2027_UCI_Gran_Fondo_World_Championships_-_Qualification_System_ENG.pdf": {
+    "name": "qualification-system-for-the-2027-uci-gran-fondo__2027_UCI_Gran_Fondo_World_Championships_-_Qualification_System_ENG.md",
+    "stem": "2027_UCI_Gran_Fondo_World_Championships_-_Qualification_System_ENG",
+    "sha256": "b14ff231ba6276d361a8cc6246be2b70309fd3a01b84b304f88e472fc01cf5c5"
+  },
   "https://assets.ctfassets.net/761l7gh5x5an/1vh6Ipk6ALkIhmYRfboZTd/177085414a42a371f72aa6784bd4f197/16-PAR-Regulations_amendments_2026.pdf": {
     "name": "part-16-para-cycling__16-PAR-Regulations_amendments_2026.md",
     "stem": "16-PAR-Regulations_amendments_2026",
     "sha256": "c83a2a2014c349d9bc807ce6ae511d5e680c13044a8a3c939d7d3cb083ac2a04"
+  },
+  "https://assets.ctfassets.net/761l7gh5x5an/266isulqhRJc8dPNcd8mfg/240275549c1614b5180731210d7372de/UCI_Part_17_-_Rule_Changes_on_23.08.2026.pdf": {
+    "name": "part-17-cycling-esports__UCI_Part_17_-_Rule_Changes_on_23.08.2026.md",
+    "stem": "UCI_Part_17_-_Rule_Changes_on_23.08.2026",
+    "sha256": "63a5adc85545cb1ed010722c56e2dda1d999f32389734a0f739747064e328b1e"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/27PPvp5fg1HTKTBAnvJg91/d22163750b9a7ae62b5afee7840e4f2b/Factors_2024.pdf": {
     "name": "2024-competition-factors__Factors_2024.md",
@@ -63,11 +68,6 @@
     "name": "part-12-discipline-and-procedures__12-DIS-202607E.md",
     "stem": "12-DIS-202607E",
     "sha256": "b9f8bb4a01505b21d360a349194b3538cdaf19bc3690fab1f2941690da35c36e"
-  },
-  "https://assets.ctfassets.net/761l7gh5x5an/2J7pd7f9f5jkhVNP7hyTfH/7839730f973d4e136f352e55e2fa8409/FINAL-2025_CEWC_Hydration_Testing_and_Weigh-In_Procedure.pdf": {
-    "name": "hydration-testing-and-weigh-in-procedure__FINAL-2025_CEWC_Hydration_Testing_and_Weigh-In_Procedure.md",
-    "stem": "FINAL-2025_CEWC_Hydration_Testing_and_Weigh-In_Procedure",
-    "sha256": "a7e1bc7f14738413d8712063c6d473e88292b1f1ca1f787e773e4cc244627641"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/2KWJcLgQgKxRXQcyzWkNlx/33bb18e771b58f04f300325f0ede0ce9/Part_8_Regulations_amendments_as_of_01.02.26.pdf": {
     "name": "part-08-indoor-cycling__Part_8_Regulations_amendments_as_of_01.02.26.md",
@@ -89,10 +89,15 @@
     "stem": "Part_3_Track_Regulations_amendments_2025_approved_in_September_2025",
     "sha256": "f96e107a35df6089ec0391e92c2765e93194101f2b540419d8e6b00bde5a3dc1"
   },
-  "https://assets.ctfassets.net/761l7gh5x5an/2TopgVx97Zwn7gL01xpYpH/ecd56498affdfcfb9075ec0b8e345771/UCI_Part_IX_-_Rule_Changes_on_01.10.2026_-_ENG.pdf": {
+  "https://assets.ctfassets.net/761l7gh5x5an/2TopgVx97Zwn7gL01xpYpH/a42fc15f492bd7ca2d39e86957d18399/UCI_Part_IX_-_Rule_Changes_on_01.10.2026_-_ENG.pdf": {
     "name": "part-09-world-championships__UCI_Part_IX_-_Rule_Changes_on_01.10.2026_-_ENG.md",
     "stem": "UCI_Part_IX_-_Rule_Changes_on_01.10.2026_-_ENG",
-    "sha256": "82c42a3a5fba66ae8229514a6c45a9e8606f1d64a33d6c0ac88c5d1c54083910"
+    "sha256": "1b17c0f4e75d47ee384c1e786a9f01460b01a34a5c13f70925366ed217d04b18"
+  },
+  "https://assets.ctfassets.net/761l7gh5x5an/2dsyXOlc8EHcdJaRgAiLIJ/5bbeb51a4e756acd30d920f1d886fc28/UCI_Certified_Riders-_Agents_20261117.pdf": {
+    "name": "agents-de-coureurs-certifies-uci-uci-certified-riders__UCI_Certified_Riders-_Agents_20261117.md",
+    "stem": "UCI_Certified_Riders-_Agents_20261117",
+    "sha256": "ef05299f58c6dc8c3a122f1794e32dc3c2ed519398cbc9ab83f3c6cba91b615b"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/2hOvrYP5aggXXHj2dzh9f3/dedefe0c95fc18aa2c1afd8ce3fd6f9b/2026_AD_HOC_RULES_-_AMENDMENTS_TO_REGULATIONS_IN_FORCE_AS_OF_01_07_2026.pdf": {
     "name": "ad-hoc-rules__2026_AD_HOC_RULES_-_AMENDMENTS_TO_REGULATIONS_IN_FORCE_AS_OF_01_07_2026.md",
@@ -139,10 +144,10 @@
     "stem": "10-CC-20260101-E",
     "sha256": "22887f8971ab9653f5c41a3ea5ea33318cb9f46e7b3d60449cbd875c26f4abca"
   },
-  "https://assets.ctfassets.net/761l7gh5x5an/3SMPW9kcLaPNZKFtOAGpNS/db4b0e61260287de26a68b6b2084c604/9-CM-20260101-E.pdf": {
-    "name": "part-09-world-championships__9-CM-20260101-E.md",
-    "stem": "9-CM-20260101-E",
-    "sha256": "74bfebf8b88348f31cb0ee69f8c5ae1600f183c3e28c5e46d9c7f8d79afd5e55"
+  "https://assets.ctfassets.net/761l7gh5x5an/3SMPW9kcLaPNZKFtOAGpNS/0617848cfc523a254468cf86d9b37c88/9-CM-20261001-E.pdf": {
+    "name": "part-09-world-championships__9-CM-20261001-E.md",
+    "stem": "9-CM-20261001-E",
+    "sha256": "f901e25388671d5b31e62b5d9e300718769ea28d68106d00da33d15fcc274baf"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/3Slohw1uSsOPgBPfLLZVMg/479750dbdc92758870d1db20a898f8f3/2026_ANNEX_1_OF_THE_AD_HOC_RULES_-_AMENDMENTS_TO_REGULATIONS_IN_FORCE_AS_OF_01_07_2026.pdf": {
     "name": "conditions-of-participation-for-individual-neutral-riders-of__2026_ANNEX_1_OF_THE_AD_HOC_RULES_-_AMENDMENTS_TO_REGULATIONS_IN_FORCE_AS_OF_01_07_2026.md",
@@ -159,35 +164,30 @@
     "stem": "5-CRO-20260701-E",
     "sha256": "441477261dbcacbc2916b002869f8163a1fca09db73c201ba1c208891944c6f1"
   },
-  "https://assets.ctfassets.net/761l7gh5x5an/3YY9ImXFrPDcp0C3UFAYlB/d02ed8d1919e2eb79a03bc636aff53b9/MTB_Rules_Changes_2027_-_EN__Upcoming_amendments_publication.pdf": {
+  "https://assets.ctfassets.net/761l7gh5x5an/3YY9ImXFrPDcp0C3UFAYlB/9afa28b5c1dea9ce4e2539527022bc33/MTB_Rules_Changes_2027_-_EN__Upcoming_amendments_publication.pdf": {
     "name": "part-04-mountain-bike__MTB_Rules_Changes_2027_-_EN__Upcoming_amendments_publication.md",
     "stem": "MTB_Rules_Changes_2027_-_EN__Upcoming_amendments_publication",
-    "sha256": "8baf5f23e41b7be40b2ab05a0f63edd7b386e313644a2da2944707af9481ba75"
-  },
-  "https://assets.ctfassets.net/761l7gh5x5an/3h0FLd2SnseyczC3IXZpwW/81c36a7f52f38647ce5009d1fac08dac/20261028_UCI_Certified_Riders-_Agents.pdf": {
-    "name": "agents-de-coureurs-certifies-uci-uci-certified-riders__20261028_UCI_Certified_Riders-_Agents.md",
-    "stem": "20261028_UCI_Certified_Riders-_Agents",
-    "sha256": "90c40a865c08c3cd12f71105a35766904bcd669edce7043d1e64a5b136a04b08"
+    "sha256": "e603b482f85c583526503417b6019fb6b9e59f685c7ff9e918f7f84919e95bfb"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/3pavbOFmuTjhAqthYpIn6n/eb059d2c8928bbd29ec19e0c902e2c2e/2026.07.01_UCI_ADT_Rules.pdf": {
     "name": "uci-anti-doping-tribunal-procedural-rules__2026.07.01_UCI_ADT_Rules.md",
     "stem": "2026.07.01_UCI_ADT_Rules",
     "sha256": "3039a0b5142c4ed215efeae23d7c9b87f1a45d7f0178bfbc544b7a5111bbf87c"
   },
-  "https://assets.ctfassets.net/761l7gh5x5an/3yzOk640gEd8yy8jeN0cYR/5d57f3579d61e0f71f79b4241d0bf045/17-CES-20260101-E.pdf": {
-    "name": "part-17-cycling-esports__17-CES-20260101-E.md",
-    "stem": "17-CES-20260101-E",
-    "sha256": "a86963cb62eb5f4730d0f894045261bd9df37230830d07a66453851824628130"
+  "https://assets.ctfassets.net/761l7gh5x5an/3yzOk640gEd8yy8jeN0cYR/11a4739bc39988a6eec9a26dee487cd3/UCI_Part_17_-_Rule_Changes_on_01.01.2026.pdf": {
+    "name": "part-17-cycling-esports__UCI_Part_17_-_Rule_Changes_on_01.01.2026.md",
+    "stem": "UCI_Part_17_-_Rule_Changes_on_01.01.2026",
+    "sha256": "d87d8df57d47b9bf49275f2a2893178159d06deaccb8cf486d2e05cf737faf35"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/42nORb31V3AuUM8Vtnjomk/691a80911977dbfaf8533253af791a27/2026_UCI_Trials_Rules_-_Part_VII_-_Rule_Changes_on_01.01.2026_-_ENG.pdf": {
     "name": "part-07-trials__2026_UCI_Trials_Rules_-_Part_VII_-_Rule_Changes_on_01.01.2026_-_ENG.md",
     "stem": "2026_UCI_Trials_Rules_-_Part_VII_-_Rule_Changes_on_01.01.2026_-_ENG",
     "sha256": "74d7b66ffa2f9008cb586b47a52431e2cc2da7fecd2b178ab7af9f43335c83ff"
   },
-  "https://assets.ctfassets.net/761l7gh5x5an/46fxAWEzYgjpQMqMe056AP/4d995f592396452ff218d381b9740150/17-CES-20260101-E.pdf": {
-    "name": "part-17-cycling-esports__46fxAWEzYgjpQMqMe056AP_17-CES-20260101-E.md",
-    "stem": "46fxAWEzYgjpQMqMe056AP_17-CES-20260101-E",
-    "sha256": "0960e3a277014ce6548d85e4cbd2df94978098a0939134d6943cd83d9c5d5edc"
+  "https://assets.ctfassets.net/761l7gh5x5an/46fxAWEzYgjpQMqMe056AP/6f5c3fb6fe100bf74856ac77d375158e/17-CES-20260823-E.pdf": {
+    "name": "part-17-cycling-esports__17-CES-20260823-E.md",
+    "stem": "17-CES-20260823-E",
+    "sha256": "51e11777a83999807296004c19d0078bbb96dc807cf1b2124ecb71af5e31a307"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/48ht0iakNWfszqkkd6KCkP/9a074221284abbac6d7e34488b38ea9a/UCI_Part_I_-_Rule_Changes_on_01.02.2026.pdf": {
     "name": "part-01-general-organisation-of-cycling-as-a-sport__UCI_Part_I_-_Rule_Changes_on_01.02.2026.md",
@@ -238,11 +238,6 @@
     "name": "part-15-cycling-for-all__15-CPT-20261001-E.md",
     "stem": "15-CPT-20261001-E",
     "sha256": "79b4d09cbf9d096702fcedc3f0571e16ed2abecea47a1eeec385fa2900da3daf"
-  },
-  "https://assets.ctfassets.net/761l7gh5x5an/4ssPO45UeJq3Vpla15aTfm/72cd79c19a5260f0fcf4aaafb507b0f3/2026_UCI_Gravel_World_Championships_-_Qualification_System_-_ENG.pdf": {
-    "name": "qualification-system-for-the-2026-uci-gravel-world__2026_UCI_Gravel_World_Championships_-_Qualification_System_-_ENG.md",
-    "stem": "2026_UCI_Gravel_World_Championships_-_Qualification_System_-_ENG",
-    "sha256": "88bef3930b0aff994ad07c48f30f369d01bbb7c9ec4f3496eae27ed75845537e"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/4x2vC8gH7hE38xE4A20PVp/0ec04f51d9455eabea46057c008f40f6/UCIProSeries_30072026.pdf": {
     "name": "participation-equipes-continentales-uci-epreuves-uci-proseries-saison__UCIProSeries_30072026.md",
@@ -329,10 +324,10 @@
     "stem": "11-JO-20260301-E_Amendments_on_01.03.2026",
     "sha256": "1e5d29abf37646059a2f0fbb77b808678ffc17509159b3c1072408444f4812d5"
   },
-  "https://assets.ctfassets.net/761l7gh5x5an/6FEzFHeA2oKMBGb5sdIvQ7/e0786b6f710d9756042a7b105ba1b2c6/2-ROA-20261019-E.pdf": {
+  "https://assets.ctfassets.net/761l7gh5x5an/6FEzFHeA2oKMBGb5sdIvQ7/aa147695595568f662d08459a7c665ba/2-ROA-20261019-E.pdf": {
     "name": "part-02-road-races__2-ROA-20261019-E.md",
     "stem": "2-ROA-20261019-E",
-    "sha256": "0dacf4f7017a74e95c4b8baa01e4a1fbac90cb86e521ad809f31fedefda0bd03"
+    "sha256": "6aaab5d33f37331c9b7ed9be03161fe2cda834fd850dead0186f36647cdcd393"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/6Snok0oMP0mtjJo3Re4Md/bf74fd785c4ccbbaf71fc5af44c7439f/Part_XVI_Para_Cycling_-_Amendments_to_Regulations_as_from_01.10.2026.pdf": {
     "name": "part-16-para-cycling__Part_XVI_Para_Cycling_-_Amendments_to_Regulations_as_from_01.10.2026.md",
@@ -429,10 +424,10 @@
     "stem": "PART_3_E_-_As_of_01.09.2026",
     "sha256": "878aea01ba6b111a3843c702e5eebfc04e732e0f88f5e6d413cbcc41a7e8993f"
   },
-  "https://assets.ctfassets.net/761l7gh5x5an/7LBRCcIhjcH5S3U0kazXqf/1c8e3e6b5b32eec64ad645884faf0a9a/LIST_OF_INDIVIDUAL_NEUTRAL_ATHLETES_AND_SUPPORT_PERSONNEL.pdf": {
+  "https://assets.ctfassets.net/761l7gh5x5an/7LBRCcIhjcH5S3U0kazXqf/c5154f7a2b1e8cfe3be6c9e95efb3d3c/LIST_OF_INDIVIDUAL_NEUTRAL_ATHLETES_AND_SUPPORT_PERSONNEL.pdf": {
     "name": "list-of-individual-neutral-athletes__LIST_OF_INDIVIDUAL_NEUTRAL_ATHLETES_AND_SUPPORT_PERSONNEL.md",
     "stem": "LIST_OF_INDIVIDUAL_NEUTRAL_ATHLETES_AND_SUPPORT_PERSONNEL",
-    "sha256": "6a74a889ab8b536ea954bc6c3a365170790aeb80380f4f6758cae9694092c42d"
+    "sha256": "5eba08c490a11bf126454645060a539062262eaacf1132fdda9e7d7988f82943"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/7cRhcMdXsyMmYlOxWFdnFM/d6daf415c4d010291c676d83a28d3910/2026.06.05_UCI_Regulations_for_Testing_and_Investigations-.pdf": {
     "name": "uci-regulations-for-testing-and-investigations__2026.06.05_UCI_Regulations_for_Testing_and_Investigations-.md",
@@ -494,10 +489,10 @@
     "stem": "protectedmarksambushmarketing_neutral",
     "sha256": "ac38885e05df0a84337c78cb47a6280996361d937e88b9dda24c1576a17a3474"
   },
-  "https://assets.ctfassets.net/761l7gh5x5an/MiBPXV3F9Y4jGKqffTUNr/30776cf4f3b4081182c27fb0a95e3264/1-GEN-20261001-E.pdf": {
-    "name": "part-01-general-organisation-of-cycling-as-a-sport__1-GEN-20261001-E.md",
-    "stem": "1-GEN-20261001-E",
-    "sha256": "2fb29a380fa3188e2a6fea1b3edf14d6a80548dc0286bc20287a6a1b392b8b71"
+  "https://assets.ctfassets.net/761l7gh5x5an/MiBPXV3F9Y4jGKqffTUNr/5d3842a851946a9d416273b67bd50ae5/1-GEN-20261019-E.pdf": {
+    "name": "part-01-general-organisation-of-cycling-as-a-sport__1-GEN-20261019-E.md",
+    "stem": "1-GEN-20261019-E",
+    "sha256": "8da2e0acd1ff5785f0835afaa6f99a833b51c8db80281b405a98245dba521126"
   },
   "https://assets.ctfassets.net/761l7gh5x5an/X3PWUWEmItPDmv4tsBYj4/c2317dee859a0c9f041bf1f25d78d535/10-CC-20250612-E_Amendments_on_01.01.2026.pdf": {
     "name": "part-10-continental-championships-and-regional-games__10-CC-20250612-E_Amendments_on_01.01.2026.md",

@@ -1,15 +1,13 @@
 ---
-source_pdf: 9-CM-20260101-E.pdf
-source_url: https://assets.ctfassets.net/761l7gh5x5an/3SMPW9kcLaPNZKFtOAGpNS/db4b0e61260287de26a68b6b2084c604/9-CM-20260101-E.pdf
-source_sha256: 74bfebf8b88348f31cb0ee69f8c5ae1600f183c3e28c5e46d9c7f8d79afd5e55
+source_pdf: 9-CM-20261001-E.pdf
+source_url: https://assets.ctfassets.net/761l7gh5x5an/3SMPW9kcLaPNZKFtOAGpNS/0617848cfc523a254468cf86d9b37c88/9-CM-20261001-E.pdf
+source_sha256: f901e25388671d5b31e62b5d9e300718769ea28d68106d00da33d15fcc274baf
 converter: pymupdf4llm
 ---
 
 > **Amendment — tracked changes.** This document shows UCI’s amendments as tracked changes: <del>struck-through</del> text is being removed and the adjacent plain text is its replacement. Some character-level edits (numbers, word fragments) from the source PDF may display imperfectly — for the clean, in-force wording see the consolidated regulation in the sidebar or the [official PDF](https://www.uci.org/regulations/3MyLDDrwJCJJ0BGGOFzOat).
 
-# **PART 9 WORLD CHAMPIONSHIPS** 
-
-**Version on 01.01.2026** 
+**PART 9 WORLD CHAMPIONSHIPS Version on 01.10.2026** 
 
 WORLD CHAMPIONSHIPS 
 
@@ -17,9 +15,9 @@ E0126
 
 1 
 
-## **PART 9 WORLD CHAMPIONSHIPS** 
+# **PART 9 WORLD CHAMPIONSHIPS** 
 
-### **Chapter I ORGANISATION OF WORLD CHAMPIONSHIPS** 
+## **Chapter I ORGANISATION OF WORLD CHAMPIONSHIPS** 
 
 - **9.1.001** Each year a World Championship shall be held according to the results of which the title of World Champion is conferred on the winners of races included in a programme determined by the Management Committee. 
 
@@ -39,7 +37,7 @@ Furthermore, the UCI may enter into a contract with a sponsor for the supply of 
 
 - **9.1.003** Races for the allocation of the World Champion title may be distributed over several separately organised events. The Management Committee shall set the number and the programme of such events. Each of those events shall be called “World Championships” qualified by a particular indication determined by the Management Committee depending on the particular speciality (“Road”, “Mountain-Bike”, etc.) 
 
-##### **Allocation of organisation** 
+#### **Allocation of organisation** 
 
 - **9.1.004** The UCI shall entrust the organisation of World Championships to one UCI member National Federation or, with the agreement of the National Federation of the country where the Championship will take place, to some other organiser. 
 
@@ -85,7 +83,7 @@ the Executive Committee may cancel or withdraw the right to organise the champio
 
 _(text modified on 01.01.04)_ 
 
-##### **Championship programme** 
+#### **Championship programme** 
 
 - **9.1.011** The date, the duration and programme of each World Championships shall be determined by the UCI Management Committee. 
 
@@ -109,7 +107,7 @@ E0126
 
 - **9.1.015** In the case of a brief postponement, riders, commissaires and all other persons involved in the event, shall remain at the venue, unless otherwise decided by the Management Committee. 
 
-##### **Protection** 
+#### **Protection** 
 
 - **9.1.016** Riders engaged and not replaced 48 hours before the start of competitions in the speciality in question as well as, where applicable, any substitutes may not participate in any cycling race during the two days preceding the start of the competition for which they were entered. 
 
@@ -119,7 +117,7 @@ Any breach of this rule will incur a fine of CHF 500 to CHF 10,000.
 
 Any organiser contravening that provision shall be liable to a fine of CHF 10,000. Riders participating in such an event shall be liable to a fine of CHF 500 to CHF 10,000. 
 
-##### **Participating National Federations** 
+#### **Participating National Federations** 
 
 - **9.1.018** Each National Federation shall participate in World Championships in a spirit of friendship and fair play and contribute to the utmost to the success of the Championships. 
 
@@ -131,7 +129,7 @@ Any organiser contravening that provision shall be liable to a fine of CHF 10,00
 
 - **9.1.022** In general each National Federation shall co-operate with the organiser and, to the extent possible, facilitate his work. 
 
-##### **Meetings** 
+#### **Meetings** 
 
 - **9.1.023** Before the beginning of races in each speciality, the organiser shall convene an information and co-ordination meeting attended by his representatives as well as by the UCI representatives all Technical Managers, commissaires, the official UCI doctor and representatives of the security services. That meeting shall be chaired by a representative of the organiser. For mountain bike disciplines, a maximum of 3 representatives per nation (including, where required, an interpreter) shall be authorised to take part in this meeting. For Track, attendance at the Team Manager’s meeting is compulsory. In the case of non-attendance, Team Managers shall be sanctioned with a fine of CHF 300.-. Attendance is defined as presence from the roll call at the start of the meeting until the meeting concludes. 
 
@@ -147,7 +145,7 @@ E0126
 
 - **9.1.024** [article abrogated on 01.01.19] **bis** 
 
-##### **Commissaires Panels** 
+#### **Commissaires Panels** 
 
 - **9.1.025** The Commissaires Panel, preferably comprising grade “A” UCI international commissaires designated by the UCI Management Committee. 
 
@@ -175,13 +173,13 @@ The duties of the Commissaires shall be:
 
 - **9.1.036** to **9.1.040** [abrogated on 01.01.98] 
 
-##### **Classification** 
+#### **Classification** 
 
 - **9.1.041** The official classification shall be drawn up by the Commissaires Panel and recorded in a set of minutes by the secretary of the Commissaires Panel. Those minutes are signed by the secretary and by the Chief Commissaire or some other commissaire designated by him. 
 
 - **9.1.042** After the end of Championships, the secretary shall prepare a set of minutes with all the results and classifications. These minutes shall be countersigned by the Chief Commissaire and appended to his report as referred to in article 9.1.054. 
 
-##### **Official ceremony** 
+#### **Official ceremony** 
 
 - **9.1.043** An official ceremony shall be held for each World Champion title. 
 
@@ -239,23 +237,23 @@ E0126
 
 6 
 
-##### **World Championships** 
+#### **World Championships** 
 
 - **9.1.051** Any infringement of the provisions of articles 9.1.044 to 9.1.050 above shall be punished by a fine of CHF 2,000 to CHF 10,000 minimum. A higher fine may be imposed depending on the advantage derived from the offence. 
 
 _(text modified on 13.08.04; 01.07.12; 01.01.19; 01.01.21)_ 
 
-##### **Prizes** 
+#### **Prizes** 
 
 - **9.1.052** The Management Committee shall fix the scale of prizes to be awarded to the riders and teams for the team time trial. 
 
 _(text modified on 01.07.12)_ 
 
-##### **Drug test** 
+#### **Drug test** 
 
 - **9.1.053** The UCI official doctor and the drug-test inspector shall ensure that the drug test be conducted according to the UCI Drug-Test Regulations. 
 
-##### **Reports** 
+#### **Reports** 
 
 - **9.1.054** Within 21 days after the end of the Championships, the Chief Commissaire and the official UCI doctor shall provide the UCI Management Committee with a detailed report on how the Championships proceeded and containing, in particular, an account of any irregularities that were observed, points that could be improved and other observations and useful suggestions. 
 
@@ -267,9 +265,9 @@ E0126
 
 7 
 
-### **Chapter II PARTICIPATION IN WORLD CHAMPIONSHIPS** 
+## **Chapter II PARTICIPATION IN WORLD CHAMPIONSHIPS** 
 
-#### **§ 1 General comments** 
+### **§ 1 General comments** 
 
 - **9.2.001** It is the National Federations who select riders to participate in World Championships. 
 
@@ -335,9 +333,9 @@ _(text modified on 01.01.00; 01.01.04; 01.10.10; 01.08.13; 23.10.19)_
 
 An injury or sickness shall be recognised as an act of God only if the rider is declared incapable of taking the start by the UCI official doctor. 
 
-#### **§ 2Selection of participants by specialty** 
+### **§ 2Selection of participants by specialty** 
 
-##### **General provision** 
+#### **General provision** 
 
 - **9.2.009** In all individual specialties, the outgoing World Champion may take part in addition to the number of starters that the National Federation of such Champions may enter under the qualification regulations. The same principle is applicable for the Olympic/Paralympic Champion on the occasion of the first World Championship following Olympic/Paralympic Games or, for the mountain bike, the next two mountain bike World Championships. 
 
@@ -353,19 +351,19 @@ E0126
 
 9 
 
-##### **Individual Road Races** 
+#### **Individual Road Races** 
 
-##### **Men Elite** 
+#### **Men Elite** 
 
 **9.2.010** The Management Committee shall decide the qualification system each year. _(text modified on 01.10.02; 01.01.05; 01.03.16)_ 
 
-##### **Men Elite** 
+#### **Men Elite** 
 
 - **9.2.011** <mark>A National Federation may enter riders of 19 years of age or more in the Men Elite individual road race. In that case, such riders may not participate in the Men Under 23 individual road race in that same year.</mark> 
 
 _(text modified on 01.01.25)_ 
 
-##### **Men Under 23** 
+#### **Men Under 23** 
 
 - **9.2.012** The Management Committee shall decide the qualification system each year. 
 
@@ -377,13 +375,13 @@ Under 23 riders who are registered with a UCI WorldTeam or a UCI ProTeam are not
 
 _(text modified aux 01.10.06; 01.01.15; 01.01.16, 01.01.25)_ 
 
-##### **Men Junior** 
+#### **Men Junior** 
 
 - **9.2.014** The Management Committee shall decide the qualification system each year. 
 
 _(text modified on 26.06.07; 01.10.11; 01.03.16)_ 
 
-##### **Women Elite** 
+#### **Women Elite** 
 
 - **9.2.015** The Management Committee shall decide the qualification system each year. 
 
@@ -393,7 +391,7 @@ _(text modified on 01.01.10; 05.02.15; 01.03.16)_
 
 _<mark>(article introduced on 01.01.25)</mark>_ 
 
-##### **Women Under 23** 
+#### **Women Under 23** 
 
 - **9.2.015ter** The Management Committee shall decide the qualification system each year. 
 
@@ -409,13 +407,13 @@ E0126
 
 10 
 
-##### **Women Junior** 
+#### **Women Junior** 
 
 - **9.2.016** The Management Committee shall decide the qualification system each year. 
 
 _(text modified on 01.03.16)_ 
 
-##### **Individual Time-Trial** 
+#### **Individual Time-Trial** 
 
 - **9.2.017** The Management Committee shall decide the qualification system each year. 
 
@@ -439,7 +437,7 @@ Under 23 riders who are registered with a UCI WorldTeam or a UCI ProTeam are not
 
 _(text modified on 01.10.06; 01.01.15; 01.01.16, 01.01.25)_ 
 
-##### **Ranking by Nations** 
+#### **Ranking by Nations** 
 
 - **9.2.020bis** The ranking by nations for the World Championships is calculated by adding the 
 
@@ -471,7 +469,7 @@ E0126
 
 _(article introduced on 01.07.15; text modified on 01.03.16; 13.10.16; 01.01.19. 01.01.25)_ 
 
-##### **Team time trial mixed relay** 
+#### **Team time trial mixed relay** 
 
 - **9.2.021** A National Federation shall be entitled to enter riders of 19 years or more in the team time trial mixed relay. 
 
@@ -499,7 +497,7 @@ E0126
 
 _(article introduced on 01.07.12; text modified on 01.08.13; 01.03.16; 01.01.19; 01.01.21)_ 
 
-##### **Track** 
+#### **Track** 
 
 - **9.2.022** The maximum number of participants by nation for each event shall be the following: 
 
@@ -616,7 +614,7 @@ E0126
 
 - **9.2.029** [article abrogated on 05.03.18] 
 
-##### **Mountain bike** 
+#### **Mountain bike** 
 
 - **9.2.030** The UCI world championships shall comprise ten specialities: the Olympic cross-country Olympic (XCO), the cross-country marathon (XCM), the cross-country team relay (XCR), the cross-country short track (XCC), the cross-country eliminator (XCE), the downhill individual (DHI), E-Mountain Bike (E-MTB) ), the enduro/e-enduro (EDR/E-EDR), the snow bike (SNO)  and the pump track (PUM). 
 
@@ -778,7 +776,7 @@ The place 33rd to 40th will be allocated following the rank of each rider, whate
 
    4. Unclassified riders: by nations in rotation (*). 
 
-##### <u>DHI Men Elite, DHI Women Elite</u> 
+#### <u>DHI Men Elite, DHI Women Elite</u> 
 
 For the qualifying round and the final: 
 
@@ -786,7 +784,7 @@ For the qualifying round and the final:
 
 2. as per the last published UCI DHI individual ranking. The best rider starting last. 
 
-##### <u>DHI Men Junior, DHI Women Junior</u> 
+#### <u>DHI Men Junior, DHI Women Junior</u> 
 
 For the qualifying round and the final: 
 
@@ -816,13 +814,11 @@ E0126
 
 19 
 
-##### <u>Enduro/E-Enduro Men Elite, Enduro/E-Enduro Women Elite, Enduro Men Junior, Enduro</u> 
-
-##### <u>Women Junior</u> 
+#### <u>Enduro/E-Enduro Men Elite, Enduro/E-Enduro Women Elite, Enduro Men Junior, Enduro Women Junior</u> 
 
 The start order for Enduro and E-Enduro shall be defined yearly. 
 
-<u>Snow Bike Men, Snow Bike Women</u> 
+#### <u>Snow Bike Men, Snow Bike Women</u> 
 
 The start order for Snow Bike shall be defined yearly. 
 
@@ -852,7 +848,7 @@ _(article introduced on 01.01.04; text modified on 01.01.06; 01.02.12; 01.01.18;
 
 _(article introduced on 01.01.04)_ 
 
-##### **Cyclo-cross** 
+#### **Cyclo-cross** 
 
 - **9.2.042** A UCI cyclo-cross world championship shall be organised for the men elite's, women elite's, men under 23's, women under 23’s (19-22 years old), men junior's and women junior’s (17-18 years old) categories. 
 
@@ -912,7 +908,7 @@ The order of nations is drawn on the basis of the results of the team relay even
 
 _(article introduced on 1.07.22)_ 
 
-##### **Ranking by nations of the UCI World Championships 9.2.045** A ranking by nations for the cyclo-cross world championships shall be drawn up **ter** by summing the points of the first three riders from each nation. 
+#### **Ranking by nations of the UCI World Championships 9.2.045** A ranking by nations for the cyclo-cross world championships shall be drawn up **ter** by summing the points of the first three riders from each nation. 
 
 The system for awarding points is based on the total number of rider starting in each category. If 100 riders start, the winner will score 100 points while the 100th placed rider would score 1. Should some starters not be given a finishing position, the last rider to be classified shall score the points for his position without taking account of the unclassified riders. Example: if 100 riders start and 80 riders are classified, the last of them will score 21 points. 
 
@@ -936,7 +932,7 @@ E0126
 
 22 
 
-##### **BMX Racing** 
+#### **BMX Racing** 
 
 _(section introduced on 30.01.09)_ 
 
@@ -946,7 +942,7 @@ in one speciality: BMX Racing.
 
 _(text modified on 01.02.12; 01.07.12; 01.01.17; 01.01.23)_ 
 
-##### **Categories** 
+#### **Categories** 
 
 - **9.2.047** The categories for which the title of world champion will be awarded are as follows: A. STANDARD 20 inch BICYCLES, (men/women riders), Championship level: 
 
@@ -972,7 +968,7 @@ _(text modified on 01.02.12; 01.07.12; 01.01.17; 01.01.23)_
 
 _(text modified on 01.02.11; 01.02.12; 01.07.12; 01.01.17; 01.01.22; 01.01.23)_ 
 
-##### **Race formats** 
+#### **Race formats** 
 
 - **9.2.047** Format of the _world championships_ (only for a category outlined in article **bis** 9.2.047). 
 
@@ -982,7 +978,7 @@ Categories outlined in article 9.2.047, part A as described in articles 6.3.009 
 
 _(article introduced on 01.02.10; text modified on 01.02.11; 04.04.14; 01.01.17; 01.01.22; 01.01.23)_ 
 
-##### **Seeding** 
+#### **Seeding** 
 
 - **9.2.047** Seeding order for the Round 1 in the BMX Racing race is based on the latest UCI **ter** Individual BMX Racing Ranking for each category (seeding order from highest to lowest ranked). Gate position selection order for Round 1 is based on the seeding order. 
 
@@ -1000,7 +996,7 @@ _(text modified on 04.04.14; 01.01.17, 01.01.22, 01.01.23)._
 
 - [article abrogated on 04.04.14] 
 
-##### **Qualification system world championships BMX Racing** 
+#### **Qualification system world championships BMX Racing** 
 
 - **9.2.047** For Men Elite, Women Elite, Men Under 23, Women Under 23, Men Juniors and **sexies** Women Juniors, the maximum number of riders for each category is determined on the basis of the UCI Individual BMX Racing ranking by nation for each such category on 3 <del>1st</del> December of the preceding season. 
 
@@ -1038,7 +1034,7 @@ These riders are automatically qualified for the UCI world championships and can
 
 _(article introduced on 01.07.12; text modified on 04.04.14; 01.01.17; 01.01.22; 01.03.22; 01.01.23)_ 
 
-##### **Registration of participants** 
+#### **Registration of participants** 
 
 - **9.2.048** All riders must be registered using the UCI on-line registration system (www.uci.ch). All team managers must attend the riders’ confirmation presenting the licenses and passports for each rider being confirmed and picking up the riders race numbers. 
 
@@ -1054,7 +1050,7 @@ E0126
 
 24 
 
-##### **Registration of support staff** 
+#### **Registration of support staff** 
 
 - **9.2.049** Each federation must appoint one (1) team manager for Championships level categories. 
 
@@ -1072,11 +1068,11 @@ E0126
 
 25 
 
-##### **Trials** 
+#### **Trials** 
 
 _(section introduced on 30.01.09)_ 
 
-##### **Allocation of UCI trials world championship event** 
+#### **Allocation of UCI trials world championship event** 
 
 - **9.2.051** Application to the UCI for the sanctioning of a trials world championship event is open to any national federation. The venue of each year's world championships shall be allocated at least three years in advance of its scheduled date by the UCI management committee, based on business/quality criteria and the recommendations from the UCI trials commission. 
 
@@ -1084,11 +1080,11 @@ _(section introduced on 30.01.09)_
 
 - **9.2.053** The site of a venue shall normally be within the national or territorial boundaries of the national federation which shall serve as the host organization for the event. 
 
-##### **General competition parameters** 
+#### **General competition parameters** 
 
 - **9.2.054** UCI trials world championships are a single competition, open to all eligible riders in possession of a UCI license. 
 
-##### **Registration of participants** 
+#### **Registration of participants** 
 
 - **9.2.055** Riders wishing to compete in the UCI trials world championships may register only under the auspices and through the agency of their national federation, using the UCI online registration system. All competition entry dates must be respected and no late entries will be accepted. 
 
@@ -1106,7 +1102,7 @@ _(text modified on 13.03.15, 30.01.17)_
 
 - **9.2.056** Each member organisation which registers riders must appoint a national team manager to represent the interests of all of its riders at the UCI trials world championships. 
 
-##### **Categories** 
+#### **Categories** 
 
 **9.2.057** Competition categories at the Trials world championships are: 
 
@@ -1130,19 +1126,19 @@ E0126
 
 26 
 
-##### **Age class** 
+#### **Age class** 
 
 - **9.2.058** Categories depend on age as stated in article 7.1.002. 
 
-##### **Competition format** 
+#### **Competition format** 
 
 **9.2.059** In all categories, the Trials world championships shall include a ½ Finals and a Final round. 
 
-##### **½ Finals** 
+#### **½ Finals** 
 
 The Trials world championships will commence with a ½ Finals round. The world championships ½ Finals round is open to all riders entered. The ½ Finals round shall consist of three laps of five sections. The commissaires’ panel will set the competition time according to the number of entered riders. 
 
-##### **Final round** 
+#### **Final round** 
 
 The riders eligible to compete in the Final rounds shall be as follows: 
 
@@ -1154,7 +1150,7 @@ The riders eligible to compete in the Final rounds shall be as follows:
 
 The scores gained in the ½ Finals round do not count in the Final round. 
 
-##### **Final procedure** 
+#### **Final procedure** 
 
 At the Final round it will be applied the six by six system: Before the start, the six riders will be presented on the start podium, in inverse order to the position obtained in the ½ Finals round. After the presentation, they must go to section one. The order to start will be determined by the result obtained in the ½ Finals round. Rider that obtained the sixth place shall start first in section one and so on. The same principle applies for the remaining sections. Once a rider finishes a section, the next rider has maximum thirty seconds to start the section. After this thirty second the sections time is running. In case of slight injury, the other rider must overtake and start the section in front of him/her. In case of tie, article 7.1.047 of the UCI Trials Regulations shall apply. Competitors taking part in the Final must have two bicycles at their disposal. The spare second bicycle shall remain in the rider’s area for the duration of the competition and may be retrieved as a replacement for the first bicycle A rider qualified for the Final who chooses not to compete in the Final shall get seventh placed in the Final classification and shall (in the Final) be replaced by the seventh placed rider in the ½ Finals. Two qualified riders choosing not to compete in the Final shall get seventh and eighth placed in the final classification and shall be replaced by the seventh and eighth placed riders in the ½ Finals (in the Finals), etc. 
 
@@ -1166,9 +1162,9 @@ E0126
 
 27 
 
-##### **Number of sections and rounds** 
+#### **Number of sections and rounds** 
 
-##### **9.2.060** The number of sections and laps are as indicated below: 
+#### **9.2.060** The number of sections and laps are as indicated below: 
 
 |**Round**|**Number of sections**|**Number of laps**|
 |---|---|---|
@@ -1177,9 +1173,9 @@ E0126
 
 _(text modified on 01.02.11; 13.03.15; 30.01.17)_ 
 
-##### **Recognition and awards** 
+#### **Recognition and awards** 
 
-##### **9.2.061** Competitors having obtained the highest number of points are declared: 
+#### **9.2.061** Competitors having obtained the highest number of points are declared: 
 
 - Women Junior UCI trials world champion 
 
@@ -1203,7 +1199,7 @@ E0126
 
 28 
 
-##### **Para Cycling (participation)** 
+#### **Para Cycling (participation)** 
 
 - **9.2.062** National Federations register their riders through the same online registration system no later than four weeks before the first race of the World Championships. At the time of registration, up to six substitutes can be added to the team for all classes combined. The registration shall give details of the number of persons making up each delegation, the riders registered for each race as well as their sport class, the accommodation used during the World Championships, full contact details of the team manager and each athlete’s time of arrival. 
 
@@ -1217,9 +1213,9 @@ _(text modified on 03.02.17; 01.07.18; 01.01.26)_
 
 - **9.2.062** Athletes may not enter a Para Cycling Road World Championship event with the Sport **bis** Class Status New (N) unless no International Classification was held on their continent in the current calendar year prior to the World Championships. _(article introduced on 08.02.21)_ 
 
-##### **World Championship qualification system (Para Cycling)** 
+#### **World Championship qualification system (Para Cycling)** 
 
-##### **General comments** 
+#### **General comments** 
 
 - **9.2.063** National Federations shall select riders to participate in world championships. 
 
@@ -1227,11 +1223,11 @@ _(article introduced on 01.10.13)_
 
 - **9.2.064** Events selected for the Para Cycling world championships are the following: 
 
-##### **Road** 
+#### **Road** 
 
 Road race – all divisions; Individual Time Trial – all divisions; Mixed Team relay – division H. 
 
-##### **Track** 
+#### **Track** 
 
 Kilometre – divisions B & C; Individual pursuit – divisions B; Mixed Team sprint – division C; Sprint – division B & C; Scratch race – division C; Elimination – division C; Mixed Tandem Team Sprint – division B. 
 
@@ -1251,15 +1247,15 @@ E0126
 
 _(article introduced on 01.10.13)_ 
 
-##### **Athletes eligibility** 
+#### **Athletes eligibility** 
 
 - **9.2.067** Except the reigning world champion, athletes participating in the UCI Para Cycling World Championships must have participated in at least one UCI Para Cycling event on the UCI International Calendar (National Championships, Class 2, Class 1, World Cup, Continental Championships, Regional Games, World Championships or Paralympic Games) during the last 12 months, but no later than 30 days before the event, defined as the Qualification Period. 
 
 _(article introduced on 01.10.13; text modified on 20.12.17; 01.07.20; 01.01.26)_ 
 
-##### **Earning slots for the World Championships** 
+#### **Earning slots for the World Championships** 
 
-**Para Cycling Track** 
+#### **Para Cycling Track** 
 
 - **9.2.068** A nation earns 1 slot in a specific Sport Class if any of its athlete has earned UCI Para Cycling Track Individual Ranking points during the Qualification Period in the respective Sport Class. 
 
@@ -1283,7 +1279,7 @@ The slots will be awarded based on the UCI Para Cycling Track Individual Ranking
 
 _(article introduced on 01.07.20; text modified on 01.01.26)_ 
 
-   - **Para Cycling Road** 
+#### **Para Cycling Road** 
 
 - **9.2.070** A nation that has earned UCI Para Cycling Road points at a Class 1, Class 2, or Continental Championships event during the Qualification Period in a specific sport class 
 
@@ -1309,11 +1305,193 @@ _(article introduced on 01.07.20; text modified on 08.02.21; 01.01.26)_
 
 _(article introduced on 01.07.20; text modified on 01.01.26)_ 
 
+#### **UCI Gravel World Championships** 
+
+#### **Participation** 
+
+- **9.2.072** Participation in the UCI Gravel World Championships is open to the same riders and categories as set out in article 18.2.003 in respect of the UCI gravel world series events. 
+
+Only holders of a valid yearly license, with a UCI ID, can enter the UCI gravel world championships. 
+
+_(article introduced on 01.10.26)_ 
+
+#### **Qualification through the UCI gravel world series** 
+
+- **9.2.073** For a given qualifier season as defined in article 18.1.009, all events of the UCI gravel world series qualify riders. 
+
+The top 25% ranked riders of each category in each UCI gravel world series event qualify individually for the next UCI Gravel World Championships. The 25% is calculated based on the number of riders who effectively take the start in each category, rounded up to the nearest whole number. 
+
+The percentage of 25% may be amended by the UCI Management Committee on a yearly basis, taking into consideration the participation in the UCI Gravel World Championships, the number of events on the UCI gravel world series and the evolution of the UCI gravel world series calendar. 
+
+Regardless of the number of riders taking the start in a given category, the first three riders of the category will qualify directly for the UCI Gravel World Championships, provided that they finish the relevant race. 
+
 WORLD CHAMPIONSHIPS 
 
 E0126 
 
 31 
+
+_(article introduced on 01.10.26)_ 
+
+#### **Other qualifications and wilcards** 
+
+- **9.2.074** In each category, the following riders are qualified: 
+
+   - the winner of the previous edition of the UCI Gravel World Championships in the corresponding category, 
+
+   - the winner of the latest gravel continental championships in the corresponding category (as confirmed by the relevant continental confederation), 
+
+   - the winner of the latest edition of the gravel national championships in the corresponding category (as confirmed by the relevant national federation). 
+
+_(article introduced on 01.10.26)_ 
+
+- **9.2.075** Each national federation may award, at its discretion, 5 (five) wild cards for each of the women elite and men elite categories. The figure is doubled for the national federation hosting the UCI Gravel World Championships. 
+
+National federations are required to inform the UCI of recipients of wild cards within the deadline communicated by the UCI. 
+
+In each category, the UCI may award wild cards at its discretion. The concerned national federation will be informed of wild cards issued by the UCI. 
+
+_(article introduced on 01.10.26)_ 
+
+#### **Registration** 
+
+- **9.2.076** Qualified or wild card riders will be required to register for the UCI Gravel World Championships in accordance with the instructions communicated by the UCI. 
+
+Age group riders will also be required to pay an entry fee. 
+
+_(article introduced on 01.10.26)_ 
+
+#### **Outfit** 
+
+- **9.2.077** Riders taking part in the UCI Gravel World Championships shall represent their nation and wear a cycling outfit, compliant with article 1.3.026 et seq., representing their national federation. 
+
+For elite categories, the jersey and the bib short must be those of the national federation as per articles 1.3.056 to 1.3.059. Paragraph 2 of article 1.3.056 applies to riders who are not supported by the concerned national federation, at the discretion of the latter. 
+
+For age group categories, unless otherwise specified by the rider’s national federation, riders are free to wear the bib short of their choice. The jersey must represent the nation of the rider and be similar to the official national outfit in terms of colors and design. Riders are authorised to have advertising on their jersey, subject to compliance with articles 1.1.089 and 1.1.090 of the UCI Regulations. 
+
+_(article introduced on 01.10.26)_ 
+
+#### **Start procedure** 
+
+**9.2.078** The start of the UCI Gravel World Championships will be organised per category with separate starts for men and women. For age group categories, the UCI technical 
+
+WORLD CHAMPIONSHIPS 
+
+E0126 
+
+32 
+
+delegate will determine, in consultation with the organiser, if some age groups of the same gender are merged at the start. 
+
+Each start, merging several categories or not, is called a “start wave”. The exact times and locations for the entrance in the start zone, the gap between the start of each wave and the call-up times will be fixed in the technical guide of the UCI Gravel World Championships and may be amended by means of a race communique. 
+
+The start time for all riders in a same start wave is the gun-time of that wave, and not the moment the rider crosses the start line. 
+
+_(article introduced on 01.10.26)_ 
+
+#### **Elite start order** 
+
+**9.2.079** The elite start order will be organised based on the points system defined below. 
+
+The system cumulates the points in the events indicated in the table below as well as with 50% of the rider’s points in each of the UCI individual elite world rankings for the following disciplines: road, mountain bike cross-country (XCO), mountain bike marathon (XCM) and cyclo-cross. The respective UCI individual elite world rankings taken into account are those registered on the last Tuesday 3 weeks before the event. 
+
+|**Rank**|**UCIGravel World Championships**<br>of the previous year (elite only)|**UCIGravel World Series**<br>(elite only)|
+|---|---|---|
+|1|1000|200|
+|2|750|180|
+|3|600|160|
+|4|500|150|
+|5|450|140|
+|6|400|130|
+|7|350|120|
+|8|300|110|
+|9|275|100|
+|10|250|90|
+|11|225|80|
+|12|200|70|
+|13|180|65|
+|14|160|60|
+|15|140|55|
+|16|120|50|
+|17|100|45|
+|18|80|40|
+|19|70|35|
+|20|60|30|
+|21|50|25|
+|22|40|20|
+|23|30|15|
+|24|20|10|
+|25|10|5|
+
+_(article introduced on 01.10.26)_ 
+
+#### **Age groups start order** 
+
+**9.2.080** The start box of each age group is made with: 
+
+- a priority box including the riders ranked in the top 3 of each UCI gravel world series and the outgoing UCI world champion; 
+
+WORLD CHAMPIONSHIPS 
+
+E0126 
+
+33 
+
+- a second box with all other riders. 
+
+In these 2 boxes, there is no further start order is applied. These boxes will be merged just before the start. 
+
+There shall be no priority box when: 
+
+- there are less than 100 starting riders in the age group, 
+
+- several age groups are merged in a start wave, regardless of the cumulated number riders in that start wave. 
+
+_(article introduced on 01.10.26)_ 
+
+#### **Signposting** 
+
+**9.2.081** All signage on the UCI Gravel World Championships course must be placed at least the Monday before the competition to allow riders to train on the course. 
+
+The signs to indicate the start boxes for each category must be installed the day prior to the race. 
+
+_(article introduced on 01.10.26)_ 
+
+#### **Timing** 
+
+- **9.2.082** The timing during UCI Gravel World Championships must be provided via: 
+
+   - active transponders for the elite races, 
+
+   - active or passive chips for age groups. 
+
+The transponder can be installed: 
+
+- on the bike, 
+
+- on one of the back numbers, or 
+
+- on the frame plate or seat post sticker. 
+
+The organiser will inform riders on how to install or use the transponder or timing chip. 
+
+The organiser may also require riders to carry a GPS tracker in accordance with article 1.3.073. 
+
+_(article introduced on 01.10.26)_ 
+
+#### **UCI World Champion titles and Awards Ceremony** 
+
+**9.2.083** At the UCI Gravel World Championships, medals and titles are awarded in each category for men and/or women, provided that at least one rider is registered in the respective category. 
+
+The UCI gravel world champion jersey must be worn by UCI world champions in all gravel events in the category in which they won their title, until the day prior to the following edition of the UCI Gravel World Championships. 
+
+_(article introduced on 01.10.26)_ 
+
+WORLD CHAMPIONSHIPS 
+
+E0126 
+
+34 
 
 **Chapter III** [chapter abrogated on 25.01.08] 
 
@@ -1321,4 +1499,4 @@ WORLD CHAMPIONSHIPS
 
 E0126 
 
-32
+35

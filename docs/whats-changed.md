@@ -9,6 +9,30 @@ them; open the corresponding regulation in the sidebar for the full text.
 
 <!-- sync-log: new entries are inserted below this line -->
 
+## 2026-12-01 sync
+
+> Automated entry — plain-English summary not yet written. Open the
+> documents below for the full text.
+
+- **Updated:** [Agents De Coureurs Certifiés UCI UCI Certified Riders' Agents (17.11.2026)](agents-de-coureurs-certifies-uci-uci-certified-riders__UCI_Certified_Riders-_Agents_20261117.md) (replaces Agents De Coureurs Certifiés UCI UCI Certified Riders' Agents (28.10.2026))
+- **Updated:** [List of Individual Neutral Athletes](list-of-individual-neutral-athletes__LIST_OF_INDIVIDUAL_NEUTRAL_ATHLETES_AND_SUPPORT_PERSONNEL.md) (replaces List of Individual Neutral Athletes)
+- **Updated:** [Part 1 — General Organisation of Cycling as a Sport (in force 19.10.2026)](part-01-general-organisation-of-cycling-as-a-sport__1-GEN-20261019-E.md) (replaces Part 1 — General Organisation of Cycling as a Sport (in force 01.10.2026))
+- **Updated:** [Part 2 — Road Races (in force 19.10.2026)](part-02-road-races__2-ROA-20261019-E.md) (replaces Part 2 — Road Races (in force 19.10.2026))
+- **Updated:** [Part 4 — Mountain Bike (amendments 01.01.2027)](part-04-mountain-bike__MTB_Rules_Changes_2027_-_EN__Upcoming_amendments_publication.md) (replaces Part 4 — Mountain Bike (amendments 01.01.2027))
+- **Added:** [Part 9 — World Championships (in force 01.10.2026)](part-09-world-championships__9-CM-20261001-E.md)
+- **Added:** [Part 9 — World Championships (amendments 01.10.2026)](part-09-world-championships__UCI_Part_IX_-_Rule_Changes_on_01.10.2026_-_ENG.md)
+- **Added:** [Part 17 — Cycling Esports (in force 23.08.2026)](part-17-cycling-esports__17-CES-20260823-E.md)
+- **Added:** [Part 17 — Cycling Esports (amendments 01.01.2026)](part-17-cycling-esports__UCI_Part_17_-_Rule_Changes_on_01.01.2026.md)
+- **Added:** [Part 17 — Cycling Esports (amendments 23.08.2026)](part-17-cycling-esports__UCI_Part_17_-_Rule_Changes_on_23.08.2026.md)
+- **Added:** [Qualification System for the 2027 UCI Gran Fondo World Championships (Haute-Savoie, France)](qualification-system-for-the-2027-uci-gran-fondo__2027_UCI_Gran_Fondo_World_Championships_-_Qualification_System_ENG.md)
+- **Removed:** Hydration Testing and Weigh-in Procedure
+- **Removed:** Part 9 — World Championships (in force 01.01.2026)
+- **Removed:** Part 9 — World Championships (amendments 01.10.2026)
+- **Removed:** Part 17 — Cycling Esports (in force 01.01.2026) · 17-CES-20260101-E
+- **Removed:** Part 17 — Cycling Esports (in force 01.01.2026) · 46fxAWEzYgjpQMqMe056AP_17-CES-20260101-E
+- **Removed:** Qualification System for the 2026 UCI Gran Fondo World Championships (Niseko, Japan)
+- **Removed:** Qualification System for the 2026 UCI Gravel World Championships (Nannup, Australia)
+
 ## 2026-11-01 sync
 
 > Automated entry — plain-English summary not yet written. Open the
