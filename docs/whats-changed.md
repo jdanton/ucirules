@@ -9,6 +9,32 @@ them; open the corresponding regulation in the sidebar for the full text.
 
 <!-- sync-log: new entries are inserted below this line -->
 
+## 2027-01-01 sync
+
+> Automated entry — plain-English summary not yet written. Open the
+> documents below for the full text.
+
+- **Updated:** [LIST_OF_INDIVIDUAL_NEUTRAL_ATHLETES_AND_SUPPORT_PERSONNEL](list-of-individual-neutral-athletes__LIST_OF_INDIVIDUAL_NEUTRAL_ATHLETES_AND_SUPPORT_PERSONNEL.md) (replaces LIST_OF_INDIVIDUAL_NEUTRAL_ATHLETES_AND_SUPPORT_PERSONNEL)
+- **Updated:** [Part 2 — Road Races (in force 01.01.2027)](part-02-road-races__2-ROA-20270101-E.md) (replaces 2-ROA-20261019-E)
+- **Updated:** [Part 6 — BMX Racing (in force 01.01.2026)](part-06-bmx-racing__6-BMX-20260101-E.md) (replaces Part 6 — BMX Racing (in force 01.01.2026))
+- **Updated:** [Part 6bis — BMX Freestyle (in force 01.01.2027)](part-06bis-bmx-freestyle__6BIS-BFR-20270101-E.md) (replaces Part 6bis — BMX Freestyle (in force 01.01.2026))
+- **Updated:** [Part 7 — Trials (in force 01.01.2026)](part-07-trials__7-TRI-20260101-E.md) (replaces Part 7 — Trials (in force 01.01.2026))
+- **Updated:** [Part 8 — Indoor Cycling (in force 01.01.2027)](part-08-indoor-cycling__PART_8_E_-_As_of_01.01.2027.md) (replaces Part 8 — Indoor Cycling (in force 01.07.2026))
+- **Added:** [Ad Hoc Rules (amendments 01.01.2027)](ad-hoc-rules__2026.09.20_UCI_AD_HOC_RULES_-_AMENDMENTS_TO_REGULATIONS.md)
+- **Added:** [Conditions of Participation for Individual Neutral Riders of Russian Sporting Nationality and Their Support Personnel (01.01.2027)](conditions-of-participation-for-individual-neutral-riders-of__2026.09.20_ANNEX_1_OF_THE_AD_HOC_RULES.md)
+- **Added:** [Part 1 — General Organisation of Cycling as a Sport (in force 19.10.2026)](part-01-general-organisation-of-cycling-as-a-sport__1-GEN-20261019-E.md)
+- **Added:** [Part 1 — General Organisation of Cycling as a Sport (in force 02.12.2026)](part-01-general-organisation-of-cycling-as-a-sport__UCI_Part_I_-_Update_of_Annex_1_on_02.12.2026.md)
+- **Added:** [Part 4 — Mountain Bike (in force 01.01.2027)](part-04-mountain-bike__4-MTB-20270101-E.md)
+- **Added:** [MTB_Rules_Changes_2027_-_EN__Upcoming_amendments_publication](part-04-mountain-bike__MTB_Rules_Changes_2027_-_EN__Upcoming_amendments_publication.md)
+- **Added:** [Part 9 — World Championships (in force 01.01.2027)](part-09-world-championships__9-CM-20270101-E.md)
+- **Added:** [Part 9 — World Championships (amendments 01.01.2027)](part-09-world-championships__UCI_Part_IX_-_Rule_Changes_on_01.01.2027_-_ENG.md)
+- **Added:** [Part 14 — Anti-Doping Rules](part-14-anti-doping-rules__2027_UCI_ADR.md)
+- **Removed:** Part 1 — General Organisation of Cycling as a Sport (in force 19.10.2026)
+- **Removed:** Part 4 — Mountain Bike (in force 01.01.2026)
+- **Removed:** MTB_Rules_Changes_2027_-_EN__Upcoming_amendments_publication
+- **Removed:** Part 9 — World Championships (amendments 01.01.2027)
+- **Removed:** Part 9 — World Championships (in force 01.10.2026)
+
 ## 2026-12-01 sync
 
 > Automated entry — plain-English summary not yet written. Open the
